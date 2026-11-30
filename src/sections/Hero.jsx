@@ -1,5 +1,5 @@
 import React from 'react';
-import { Star, ShieldCheck, ArrowRight, Scissors } from 'lucide-react';
+import { Star, ShieldCheck, Scissors } from 'lucide-react';
 import WhatsAppIcon from '../components/WhatsAppIcon';
 
 const WA_URL = "https://wa.me/905522742383?text=Merhaba%20Nurkan%20Bey%2C%20randevu%20almak%20istiyorum.";
@@ -23,9 +23,9 @@ export default function Hero() {
 
             {/* Headline */}
             <h1 className="font-sans font-extrabold text-3xl sm:text-5xl lg:text-[56px] xl:text-[62px] leading-[1.1] sm:leading-[1.08] text-[#161719] tracking-tight mb-5">
-              KİŞİYE ÖZEL <br />
-              <span className="text-[#9E7A3B]">SAÇ & SAKAL</span> <br />
-              TASARIMI
+              ÇORUM ERKEK KUAFÖRÜ <br />
+              <span className="text-[#9E7A3B]">NURKAN AYDOĞDU</span> <br />
+              SAÇ & SAKAL TASARIMI
             </h1>
 
             {/* Subheading */}
@@ -87,10 +87,10 @@ export default function Hero() {
               <div className="relative rounded-xl overflow-hidden bg-white shadow-2xl border border-gray-200 group">
                 <img
                   src="/nurkan.jpg"
-                  alt="Nurkan Aydoğdu - Erkek Kuaförü ve Saç Tasarımcısı"
+                  alt="Çorum Erkek Kuaförü Nurkan Aydoğdu - Saç ve Sakal Tasarımı"
                   width="440"
                   height="580"
-                  fetchpriority="high"
+                  fetchPriority="high"
                   className="w-full h-[420px] sm:h-[500px] lg:h-[580px] object-cover object-[center_40%] contrast-[1.05] brightness-[1.02] transition-transform duration-700 ease-out group-hover:scale-105"
                 />
 

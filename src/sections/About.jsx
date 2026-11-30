@@ -1,8 +1,4 @@
 import React from 'react';
-import { Play, Scissors, Award, CheckCircle2, ShieldCheck } from 'lucide-react';
-import WhatsAppIcon from '../components/WhatsAppIcon';
-
-const WA_URL = "https://wa.me/905522742383?text=Merhaba%20Nurkan%20Bey%2C%20randevu%20almak%20istiyorum.";
 
 export default function About() {
   return (
@@ -24,7 +20,7 @@ export default function About() {
             <div className="relative rounded-2xl overflow-hidden bg-[#222428] border border-white/10 shadow-2xl group">
               <img
                 src="/nurkan-portrait.jpg"
-                alt="Nurkan Aydoğdu - Kurucu & Erkek Kuaförü"
+                alt="Nurkan Aydoğdu - Çorum Erkek Kuaförü ve Berber"
                 width="600"
                 height="600"
                 loading="lazy"

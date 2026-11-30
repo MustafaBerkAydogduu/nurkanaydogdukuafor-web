@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Instagram, Phone, MapPin, Clock, ArrowUpRight, Lock, ShieldCheck } from 'lucide-react';
+import { Instagram, Phone, MapPin, Clock } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 import LegalModal from './LegalModal';
 

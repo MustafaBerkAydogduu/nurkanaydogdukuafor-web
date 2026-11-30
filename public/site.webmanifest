@@ -1,6 +1,7 @@
 {
-  "name": "Kuaför Nurkan Aydoğdu",
+  "name": "Çorum Erkek Kuaförü Nurkan Aydoğdu",
   "short_name": "Nurkan Aydoğdu",
+  "description": "Çorum Merkez'de Nurkan Aydoğdu Erkek Kuaförü ve Berber Salonu. Modern saç kesimi, sakal tasarımı ve kişiye özel erkek bakım hizmetleri.",
   "icons": [
     {
       "src": "/favicon-192x192.png",
@@ -15,8 +16,8 @@
       "purpose": "any maskable"
     }
   ],
-  "theme_color": "#0D0E11",
-  "background_color": "#0D0E11",
+  "theme_color": "#FFFFFF",
+  "background_color": "#FFFFFF",
   "display": "standalone",
   "start_url": "/"
 }
